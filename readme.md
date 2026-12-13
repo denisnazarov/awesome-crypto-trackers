@@ -727,7 +727,6 @@
 - https://www.coingecko.com
 - https://bloopa.net
 
-
 ### Rollups
 - https://welovetheblobs.xyz
 - https://rollup.wtf
