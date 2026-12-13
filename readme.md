@@ -725,6 +725,8 @@
 - https://messari.io/screener
 - https://coin360.com
 - https://www.coingecko.com
+- https://bloopa.net
+
 
 ### Rollups
 - https://welovetheblobs.xyz
